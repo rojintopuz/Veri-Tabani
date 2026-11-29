@@ -5,7 +5,7 @@ Her modül sahibi kendi modülü için **3 test senaryosu** yazar (pozitif + neg
 
 | Test eden | Test edilen modül | Durum | Not |
 |---|---|---|---|
-| Meltem Can | M1 – Hasta & Muayene | ⏳ | |
+| Meltem Can | M1 – Hasta & Muayene | ✅ | TS-M1-01, TS-M1-02, TS-M1-03 adımları doğrulandı (gelecek tarih tetikleyicisi tarayıcı sınırı atlanarak da denendi). |
 | Elifnur Özkaya | M2 – Doktor & Reçete | ✅ | TS-M2-01, TS-M2-02, TS-M2-03 adımları doğrulandı. |
 | Altyn Baktybekova | M3 – Eczane & Satış | ⏳ | |
 | Rojin Topuz | M4 – İlaç & Tedarik | ⏳ | |
