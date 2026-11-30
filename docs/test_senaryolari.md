@@ -8,7 +8,7 @@ Her modül sahibi kendi modülü için **3 test senaryosu** yazar (pozitif + neg
 | Meltem Can | M1 – Hasta & Muayene | ✅ | TS-M1-01, TS-M1-02, TS-M1-03 adımları doğrulandı (gelecek tarih tetikleyicisi tarayıcı sınırı atlanarak da denendi). |
 | Elifnur Özkaya | M2 – Doktor & Reçete | ✅ | TS-M2-01, TS-M2-02, TS-M2-03 adımları doğrulandı. |
 | Altyn Baktybekova | M3 – Eczane & Satış | ⏳ | |
-| Rojin Topuz | M4 – İlaç & Tedarik | ⏳ | |
+| Rojin Topuz | M4 – İlaç & Tedarik | ✅ | TS-M4-01, TS-M4-02, TS-M4-03 adımları doğrulandı. Ek bulgular: satış verileri eklenince 18 eczane-ilaç çiftinde stok eksiye düşüyordu (#38 ile düzeltildi); olmayan bir tedarik silinmeye çalışıldığında da "Tedarik silindi" mesajı gösteriliyor (normal kullanımda oluşmaz). |
 
 Durum: ✅ geçti · ❌ hata bulundu (Issue numarası nota yazılır) · ⏳ test edilmedi
 

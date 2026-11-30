@@ -5,10 +5,12 @@ Hasta, doktor, muayene, ilaç, reçete, eczane, satış ve tedarik süreçlerini
 
 | | |
 |---|---|
-| 📄 Rapor | `docs/rapor/eczane_vtys_rapor.pdf` *(eklenecek)* |
-| 📊 Sunum | `docs/sunum/eczane_vtys_sunum.pdf` *(eklenecek)* |
-| 🗺️ ER diyagramı | `docs/er/eczane_er.png` *(eklenecek)* |
-| 🗄️ Tek parça kurulum SQL'i | `docs/teslim/tam_kurulum.sql` *(eklenecek)* |
+| 🗺️ ER diyagramı (Chen) | [docs/er/eczane_er.png](docs/er/eczane_er.png) · kaynak: [eczane_er.drawio](docs/er/eczane_er.drawio) |
+| 🧩 İlişkisel şema | [docs/er/iliskisel_sema.png](docs/er/iliskisel_sema.png) |
+| 🗄️ Tek parça kurulum SQL'i | [docs/teslim/tam_kurulum.sql](docs/teslim/tam_kurulum.sql) |
+| 🧪 Test senaryoları ve çapraz test sonuçları | [docs/test_senaryolari.md](docs/test_senaryolari.md) |
+| 📸 Uygulama ekran görüntüleri | [docs/ekran_goruntuleri/](docs/ekran_goruntuleri/) |
+| 📄 Proje raporu (.docx) ve MS Access dosyası (.accdb) | Ders sistemine yüklenmiştir |
 | 🤝 Katkı kuralları | [CONTRIBUTING.md](CONTRIBUTING.md) |
 
 ---
@@ -42,13 +44,17 @@ Her hastanın benzersiz bir kimlik numarası, adı, adresi ve yaşı vardır. He
 
 ER diyagramı **Chen gösterimiyle** çizilmiştir (dikdörtgen: varlık, elips: nitelik, eşkenar dörtgen: ilişki).
 
-> `docs/er/eczane_er.png` eklendiğinde burada görünecek.
+Anahtar nitelikler altı çizili, çok değerli nitelik (eczane telefonu) çift elipsle gösterilmiştir. Çizgilerdeki M, N, P harfleri kardinaliteyi belirtir.
+
+![ER diyagramı](docs/er/eczane_er.png)
 
 ---
 
 ## İlişkisel şema
 
 PK **kalın**, FK *italik*.
+
+![İlişkisel şema](docs/er/iliskisel_sema.png)
 
 | Tablo | Kolonlar |
 |---|---|

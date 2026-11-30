@@ -1,5 +1,4 @@
 # Her dosyanin tek sahibi vardir (CONTRIBUTING.md).
-# Kullanici adlarini Rojin doldurur: "@" isareti + GitHub kullanici adi.
 # Sahibi olmayan bir dosyayi degistiren PR, sahibinin onayini bekler.
 
 # --- Rojin Topuz (M1 + koordinasyon) ---
@@ -10,27 +9,26 @@
 /app/templates/hasta_muayene/       @rojintopuz
 
 # --- Meltem Can (M2 + veritabani altyapisi) ---
-# /db/                              @MELTEM_KULLANICI_ADI
-# /scripts/db_kur.py                @MELTEM_KULLANICI_ADI
-# /.github/workflows/               @MELTEM_KULLANICI_ADI
-# /app/moduller/doktor_recete/      @MELTEM_KULLANICI_ADI
-# /app/templates/doktor_recete/     @MELTEM_KULLANICI_ADI
+/db/                              @meltemcann
+/scripts/db_kur.py                @meltemcann
+/.github/workflows/               @meltemcann
+/app/moduller/doktor_recete/      @meltemcann
+/app/templates/doktor_recete/     @meltemcann
 
 # --- Elifnur Ozkaya (M3 + uygulama iskeleti) ---
-# /.devcontainer/                   @ELIFNUR_KULLANICI_ADI
-# /requirements.txt                 @ELIFNUR_KULLANICI_ADI
-# /run.py                           @ELIFNUR_KULLANICI_ADI
-# /app/__init__.py                  @ELIFNUR_KULLANICI_ADI
-# /app/db.py                        @ELIFNUR_KULLANICI_ADI
-# /app/templates/base.html          @ELIFNUR_KULLANICI_ADI
-# /app/templates/index.html         @ELIFNUR_KULLANICI_ADI
-# /app/moduller/eczane_satis/       @ELIFNUR_KULLANICI_ADI
-# /app/templates/eczane_satis/      @ELIFNUR_KULLANICI_ADI
+/.devcontainer/                   @elifnurozkaya
+/requirements.txt                 @elifnurozkaya
+/run.py                           @elifnurozkaya
+/app/__init__.py                  @elifnurozkaya
+/app/db.py                        @elifnurozkaya
+/app/templates/base.html          @elifnurozkaya
+/app/templates/index.html         @elifnurozkaya
+/app/moduller/eczane_satis/       @elifnurozkaya
+/app/templates/eczane_satis/      @elifnurozkaya
 
 # --- Altyn Baktybekova (M4 + dokumantasyon) ---
-# /docs/                            @ALTYN_KULLANICI_ADI
-# /app/moduller/ilac_tedarik/       @ALTYN_KULLANICI_ADI
-# /app/templates/ilac_tedarik/      @ALTYN_KULLANICI_ADI
+/docs/                            @altynbaktybekova
+/app/moduller/ilac_tedarik/       @altynbaktybekova
+/app/templates/ilac_tedarik/      @altynbaktybekova
 
-# Not: Satirlarin basindaki "#" isaretini, kullanici adini yazdiktan sonra kaldirin.
 # GitHub'da sonraki satir oncekini ezer; bu yuzden "*" en ustte durur.
